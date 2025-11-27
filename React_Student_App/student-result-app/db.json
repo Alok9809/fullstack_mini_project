@@ -1,0 +1,39 @@
+{
+  "students": [
+    {
+      "name": "Alok",
+      "section": "CB",
+      "marks": 100,
+      "grade": "O",
+      "id": 1
+    },
+    {
+      "name": "Ayush Mishra",
+      "section": "CB",
+      "marks": 90,
+      "grade": "A+",
+      "id": 2
+    },
+    {
+      "name": "Karan Dixit",
+      "section": "Z",
+      "marks": 70,
+      "grade": "B+",
+      "id": 3
+    },
+    {
+      "name": "Aniket Goyal",
+      "section": "H",
+      "marks": 74,
+      "grade": "A",
+      "id": 4
+    },
+    {
+      "name": "Aditya Varshney",
+      "section": "CA",
+      "marks": 80,
+      "grade": "A+",
+      "id": 5
+    }
+  ]
+}
